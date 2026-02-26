@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería | Villa Lupita Eventos</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>Villa Lupita</h1>
+                <span>Eventos</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="galeria.html" class="active">Galería</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Redes Sociales Flotantes -->
+    <div class="social-float">
+        <a href="#" class="social-btn instagram" title="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" class="social-btn whatsapp" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="#" class="social-btn facebook" title="Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+    </div>
+
+    <!-- Header de Página -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Galería de Eventos</h1>
+            <p>Conoce nuestros espacios y momentos inolvidables</p>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="galeria-section">
+        <div class="container">
+            <!-- Filtros -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="bodas">Bodas</button>
+                <button class="filter-btn" data-filter="xv">XV Años</button>
+                <button class="filter-btn" data-filter="corporativos">Corporativos</button>
+                <button class="filter-btn" data-filter="espacios">Espacios</button>
+            </div>
+
+            <!-- Grid de Imágenes -->
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="bodas">
+                    <img src="https://kimi-web-img.moonshot.cn/img/s3.us-west-2.amazonaws.com/b07a7868f744ef88e51968b6fb711591267d7072.jpeg" alt="Boda en Jardín">
+                    <div class="gallery-overlay">
+                        <h3>Boda en Jardín</h3>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="espacios">
+                    <img src="https://kimi-web-img.moonshot.cn/img/simpolo-web.s3.ap-south-1.amazonaws.com/70bb4e23b32a3eb22765b8377bf01d4830548498.jpg" alt="Terraza Principal">
+                    <div class="gallery-overlay">
+                        <h3>Terraza Principal</h3>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="xv">
+                    <img src="https://kimi-web-img.moonshot.cn/img/img.partyslate.com/3446873a4e21033d9b8d1937aad0581cb3d6521d.jpg" alt="XV Años Nocturno">
+                    <div class="gallery-overlay">
+                        <h3>XV Años - Ambiente Nocturno</h3>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="espacios">
+                    <img src="https://kimi-web-img.moonshot.cn/img/stories-editor.hilton.com/ebe7e3a4ea9310206e6b9c30eb4a6cdb9f38df70.jpg" alt="Área Lounge">
+                    <div class="gallery-overlay">
+                        <h3>Área Lounge</h3>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bodas">
+                    <img src="https://kimi-web-img.moonshot.cn/img/saraheichstedtphotography.com/fbef1ddbdeaa53bed1e7b58d342af2a6831cf463.jpg" alt="Ceremonia al Aire Libre">
+                    <div class="gallery-overlay">
+                        <h3>Ceremonia al Aire Libre</h3>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="corporativos">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.wholeblossoms.com/faf92cd0ea8197ed6898c9ae67ad3ac5e385f646.jpg" alt="Evento Corporativo">
+                    <div class="gallery-overlay">
+                        <h3>Evento Corporativo</h3>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="espacios">
+                    <img src="https://kimi-web-img.moonshot.cn/img/images.squarespace-cdn.com/6b9321721ab3989fa684be04c41ea2e3cd9864b1.webp" alt="Jardín Decorado">
+                    <div class="gallery-overlay">
+                        <h3>Jardín Decorado</h3>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="xv">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.tagvenue.com/68f8723829e422118968cadbd895948133340141.jpg" alt="Fiesta de XV">
+                    <div class="gallery-overlay">
+                        <h3>Fiesta de XV Años</h3>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <a class="lightbox-prev">&#10094;</a>
+        <a class="lightbox-next">&#10095;</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Villa Lupita Eventos</h3>
+                    <p>Haciendo realidad tus momentos especiales</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Tu Ciudad, Dirección</p>
+                    <p><i class="fas fa-phone"></i> +52 123 456 7890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Villa Lupita Eventos. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
